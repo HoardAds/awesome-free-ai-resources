@@ -69,6 +69,7 @@ Maintained by [HoardAds](https://hoardads.com). This list is the GitHub edition 
 - [Photopea](https://www.photopea.com/) - A Photoshop-class editor in the browser: every editing tool is free, PSD/AI/Sketch files open natively, and files never leave your device.
 - [Blender](https://www.blender.org/download/) - The complete professional 3D suite under the GPL: free for any purpose, including commercial work, and what you create is yours.
 - [Excalidraw](https://excalidraw.com) - Hand-drawn-style whiteboard, free forever with no sign-up; open source under MIT, so you can self-host it too.
+- [Shuka Planet](https://shukaplanet.com/) - Free AI subscription price comparison: browse ChatGPT Plus, Claude, Gemini and Grok prices across sellers in CNY with warranty terms and check dates; no sign-up, no card, no trial clock.
 
 → Details, limits and eligibility: [hoardads.com/free-resources/#truly-free](https://hoardads.com/free-resources/#truly-free)
 
