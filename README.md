@@ -76,6 +76,8 @@ Maintained by [HoardAds](https://hoardads.com). This list is the GitHub edition 
 
 Every entry was checked by hand against the provider's official pricing or program page — not a blog post, not another list. The last full verification pass was **11 November 2026**; limited-time offers are re-checked monthly and the rest quarterly. If an offer's terms change materially, the entry is updated or pulled.
 
+- [dpeakm Freebies](https://dpeakm.com/freebies/) - Verified free tiers and startup credits guides in Chinese, terms checked one by one.
+
 ## Contributing
 
 Additions are welcome if they are genuinely free: a real free tier, a credit program, or a free-forever tool. Please link the provider's **official** page and state the concrete free allowance (numbers, not adjectives) in the description. Not accepted: affiliate links, plain discounts dressed up as freebies, time-limited trials, and anything you have not verified on the official page yourself.
